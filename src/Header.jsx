@@ -1,7 +1,9 @@
 // @ts-check
 
 export const Header = () => {
-  return <></>
+  return <>
+  <header>Dog アプリ</header>
+  </>
 }
 
 export default Header
