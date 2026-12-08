@@ -1,7 +1,10 @@
 // @ts-check
 
-export const DogImage = (imgUrl) => {
-  return <img src={imgUrl} alt="Dog" className="dog-image" />
+/**
+ * @param {{ imageUrl: string }} props
+ */
+export const DogImage = ({ imageUrl }) => {
+  return <img src={imageUrl} alt="Dog" className="dog-image" />
 }
 
 export default DogImage
